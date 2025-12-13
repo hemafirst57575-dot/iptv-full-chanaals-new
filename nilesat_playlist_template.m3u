@@ -1,0 +1,31 @@
+#EXTM3U url-tvg="http://YOUR_PROVIDER_HOST:PORT/xmltv.php?username=USER&password=PASS"
+# Generated: 2025-12-13T08:07:41.165971Z
+# Replace STREAM_URL with legal sources (official apps, broadcasters, or your paid provider).
+#EXTINF:-1 tvg-id="AlQuranMakkah" tvg-name="Al Quran Al Kareem (Makkah)" tvg-logo="" group-title="Religious", Al Quran Al Kareem (Makkah)
+STREAM_URL
+#EXTINF:-1 tvg-id="AlSunnahMadinah" tvg-name="Al Sunnah Al Nabawiyah (Madinah)" tvg-logo="" group-title="Religious", Al Sunnah Al Nabawiyah (Madinah)
+STREAM_URL
+#EXTINF:-1 tvg-id="SaudiTV1" tvg-name="Saudi TV 1" tvg-logo="" group-title="KSA", Saudi TV 1
+STREAM_URL
+#EXTINF:-1 tvg-id="ONTV" tvg-name="ON TV" tvg-logo="" group-title="Egypt", ON TV
+STREAM_URL
+#EXTINF:-1 tvg-id="CBC" tvg-name="CBC" tvg-logo="" group-title="Egypt", CBC
+STREAM_URL
+#EXTINF:-1 tvg-id="DMC" tvg-name="DMC" tvg-logo="" group-title="Egypt", DMC
+STREAM_URL
+#EXTINF:-1 tvg-id="AlArabiya" tvg-name="Al Arabiya" tvg-logo="" group-title="News", Al Arabiya
+STREAM_URL
+#EXTINF:-1 tvg-id="SkyNewsArabia" tvg-name="Sky News Arabia" tvg-logo="" group-title="News", Sky News Arabia
+STREAM_URL
+#EXTINF:-1 tvg-id="MBC1" tvg-name="MBC 1" tvg-logo="" group-title="Entertainment", MBC 1
+STREAM_URL
+#EXTINF:-1 tvg-id="MBCAction" tvg-name="MBC Action" tvg-logo="" group-title="Entertainment", MBC Action
+STREAM_URL
+#EXTINF:-1 tvg-id="RotanaCinema" tvg-name="Rotana Cinema" tvg-logo="" group-title="Movies", Rotana Cinema
+STREAM_URL
+#EXTINF:-1 tvg-id="RotanaKhalejia" tvg-name="Rotana Khalejia" tvg-logo="" group-title="Entertainment", Rotana Khalejia
+STREAM_URL
+#EXTINF:-1 tvg-id="NileNews" tvg-name="Nile News" tvg-logo="" group-title="News", Nile News
+STREAM_URL
+#EXTINF:-1 tvg-id="AlNahar" tvg-name="Al Nahar" tvg-logo="" group-title="Egypt", Al Nahar
+STREAM_URL
